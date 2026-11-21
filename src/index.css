@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Outfit', Arial, sans-serif;
+  color: #0B1320;
+  background: #f8fafc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+img {
+  max-width: 100%;
+}
+
+button, a, input, select, textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible, a:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible {
+  outline: 3px solid rgba(37, 150, 190, .55);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: rgba(37, 150, 190, .22);
+}
+
+/* Partners logo marquee: scrolls left to right */
+.partner-marquee {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
+.partner-marquee-track {
+  display: flex;
+  width: max-content;
+  padding: 0.5rem 0;
+  animation: partner-scroll-right 40s linear infinite;
+}
+.partner-marquee:hover .partner-marquee-track {
+  animation-play-state: paused;
+}
+@keyframes partner-scroll-right {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .partner-marquee { overflow-x: auto; }
+  .partner-marquee-track { animation: none; }
+}
+
+/* Scroll reveal (added to elements by JS only, so content is never hidden without it) */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1);
+}
+.reveal.reveal-in {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
