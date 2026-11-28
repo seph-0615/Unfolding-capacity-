@@ -31,3 +31,5 @@ This is the offline development copy. It does not publish changes to the live we
 
 - The contact/booking integrations and external social links remain as they were in the supplied project.
 - Dependency installation could not be completed in the build environment, so run `npm install` and then `npm run build` locally to verify the production build. If npm reports an error, share the complete terminal output.
+
+- Replaced the Our Philosophy section image with the enhanced local workshop photo (`public/philosophy-workshop.jpg`).

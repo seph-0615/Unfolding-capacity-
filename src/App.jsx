@@ -1058,7 +1058,7 @@ const App = () => {
         <section id="about" className="py-20 bg-white">
           <div className="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
             <div className="relative rounded-3xl overflow-hidden shadow-xl group aspect-[4/5]">
-               <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=2084" className="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-105" alt="Collaboration" />
+               <img src="/philosophy-workshop.jpg" className="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-105" alt="Participants collaborating in a leadership workshop" />
                <div className="absolute inset-0 bg-[#2596be]/10 mix-blend-multiply transition-opacity duration-700 group-hover:opacity-0" />
             </div>
             <div className="pl-0 lg:pl-6">
